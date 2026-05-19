@@ -1,16 +1,56 @@
-# React + Vite
+# 🍌 Banana Land
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The most a-peel-ing place on the web. A whimsical, animated banana-themed React app packed with falling bananas, spinning emojis, a cursor trail, a banana counter, and fun facts.
 
-Currently, two official plugins are available:
+![Banana Land](https://img.shields.io/badge/bananas-infinite-yellow?style=flat-square)
+![React](https://img.shields.io/badge/React-19-blue?style=flat-square&logo=react)
+![Vite](https://img.shields.io/badge/Vite-8-purple?style=flat-square&logo=vite)
+![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Banana Rain** — 20 bananas fall continuously across the screen
+- **Mouse Trail** — banana emojis follow your cursor
+- **Spinning & Bouncing** animations
+- **Wave row** — synchronized wave animation
+- **Banana Counter** — click to collect bananas
+- **Facts grid** — six real banana facts with hover effects
+- Fully responsive layout
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Quick Start
 
-## Expanding the ESLint configuration
+```bash
+git clone https://github.com/amirbcampos/banana.git
+cd banana
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Open [http://localhost:5173](http://localhost:5173) in your browser.
+
+## Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Build for production |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Run ESLint |
+
+## Tech Stack
+
+- [React 19](https://react.dev/)
+- [Vite 8](https://vite.dev/)
+- Plain CSS with custom properties and keyframe animations
+
+## Contributing
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR.
+
+## Code of Conduct
+
+This project follows the [Contributor Covenant](CODE_OF_CONDUCT.md). By participating you agree to abide by its terms.
+
+## License
+
+[MIT](LICENSE) © 2026 amirbcampos

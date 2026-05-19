@@ -1,7 +1,17 @@
 {
   "name": "banana",
-  "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "The most a-peel-ing place on the web — a whimsical banana-themed React app",
+  "license": "MIT",
+  "keywords": ["banana", "react", "vite", "animation", "fun"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amirbcampos/banana.git"
+  },
+  "homepage": "https://github.com/amirbcampos/banana#readme",
+  "bugs": {
+    "url": "https://github.com/amirbcampos/banana/issues"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
